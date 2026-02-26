@@ -1,0 +1,156 @@
+.card_box{
+    background: linear-gradient(145deg,#0B1120,#0F172A);
+    border: 1px solid rgba(37,99,235,0.2);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.card_box:hover{
+    transform: translateY(-6px);
+    border-color: #22D3EE;
+}
+
+.image img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card_info{
+    padding: 1.2rem;
+    text-align: center;
+}
+
+
+/* ================= EMPTY STATE ================= */
+
+.emptyState{
+    text-align: center;
+    padding: 3rem 1rem;
+    opacity: 0.7;
+    font-size: 0.95rem;
+}
+
+/* ================= ID BADGE ================= */
+
+.idBadge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: linear-gradient(135deg,#2563EB,#1E40AF);
+    color: #ffffff;
+    font-size: 0.7rem;
+    padding: .3rem .6rem;
+    border-radius: .5rem;
+    font-weight: 600;
+}
+
+/* ================= WALLET STYLE ================= */
+
+.wallet{
+    font-size: 0.8rem;
+    opacity: 0.75;
+    margin-top: .4rem;
+    letter-spacing: 0.5px;
+}
+
+/* ================= VERIFIED TAG ================= */
+
+.verifiedTag{
+    display: inline-block;
+    margin-top: .6rem;
+    font-size: 0.7rem;
+    background: rgba(34,211,238,0.15);
+    color: #22D3EE;
+    padding: .3rem .6rem;
+    border-radius: .4rem;
+    font-weight: 600;
+}
+
+/* ================= STATUS BASE ================= */
+
+.vote_Status {
+    margin-top: 1rem;
+    padding: 0.65rem 1.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    letter-spacing: 0.4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: all 0.3s ease;
+    min-width: 140px;
+    white-space: nowrap;
+}
+
+/* ================= VOTED ================= */
+
+.voted {
+    background: linear-gradient(135deg,#10B981,#059669);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(16,185,129,0.35);
+    animation: softPulse 2.5s infinite;
+}
+
+.voted:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(16,185,129,0.45);
+}
+
+/* ================= NOT VOTED ================= */
+
+.not_voted {
+    background: linear-gradient(135deg,#EF4444,#DC2626);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(239,68,68,0.35);
+}
+
+.not_voted:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(239,68,68,0.45);
+}
+
+/* ================= PULSE ================= */
+
+@keyframes softPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(16,185,129,0.5);
+    }
+    70% {
+        box-shadow: 0 0 0 14px rgba(16,185,129,0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(16,185,129,0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px){
+    .vote_Status{
+        font-size: 0.8rem;
+        padding: 0.55rem 1rem;
+        min-width: 120px;
+    }
+}
+
+@media (max-width: 480px){
+    .vote_Status{
+        width: 100%;
+        font-size: 0.8rem;
+        padding: 0.6rem;
+        border-radius: 0.6rem;
+    }
+
+    .verifiedTag{
+        font-size: 0.65rem;
+    }
+
+    .wallet{
+        font-size: 0.75rem;
+    }
+}
